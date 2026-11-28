@@ -3,9 +3,9 @@
  "category": "ruleSet",
  "data": {
   "createdAt": "2026-01-09T17:41:43.779Z",
-  "updatedAt": "2026-01-09T17:41:43.779Z",
+  "updatedAt": "2026-11-23T07:38:51.449104Z",
   "isDeleted": false,
-  "testedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "2026-11-23T07:38:51.448Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "63779cf8-c71d-4163-be36-ea61188a4ff3",
   "version": "draft",
@@ -29,7 +29,7 @@
  "sourceType": "",
  "executedValue": 5000,
  "config": null,
- "value": null,
+ "query": null,
  "next": "",
  "previous": "",
  "schemaId": ""
@@ -44,7 +44,7 @@
  "sourceType": "",
  "executedValue": "archit",
  "config": null,
- "value": null,
+ "query": null,
  "next": "",
  "previous": "",
  "schemaId": ""
@@ -120,11 +120,15 @@
     "CacheKeys": ""
    },
    "timezone": "",
-   "dateFormat": "",
+   "dateFormat": "in",
    "timeout": 0,
    "timeoutAsync": 0,
    "timeoutCron": 0,
-   "styles": null
+   "styles": null,
+   "datamask": {
+    "enableInTest": false,
+    "keys": null
+   }
   },
   "isDemo": false,
   "warnings": null,

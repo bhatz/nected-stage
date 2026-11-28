@@ -1,0 +1,38 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2026-07-21T09:27:21.923Z",
+  "updatedAt": "2026-07-21T09:27:21.923Z",
+  "isDeleted": false,
+  "entityId": "9b372198-df93-40e0-aca8-880bac4f2ba1",
+  "name": "testlist",
+  "moduleId": "7bf150d5-2aa2-4301-a194-97af5c8c6dbd",
+  "dataType": "list",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": [
+     "PL",
+     "BL",
+     "HL",
+     "LAP"
+    ]
+   }
+  ]
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-07-21T09:27:21.929835Z",
+   "updatedAt": "2026-07-21T09:27:21.929835Z",
+   "entityCommitId": "",
+   "entityType": "module_schema",
+   "entityId": "9b372198-df93-40e0-aca8-880bac4f2ba1",
+   "entityVersion": "live",
+   "entityNodeId": "module",
+   "dependencyType": "module",
+   "dependencyId": "7bf150d5-2aa2-4301-a194-97af5c8c6dbd",
+   "dependencyVersion": "live"
+  }
+ ]
+}

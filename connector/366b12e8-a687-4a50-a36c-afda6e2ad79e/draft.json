@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "anthropic",
+ "data": {
+  "createdAt": "2026-10-28T17:01:58.809Z",
+  "updatedAt": "2026-10-28T17:02:09.649683Z",
+  "isDeleted": false,
+  "entityId": "366b12e8-a687-4a50-a36c-afda6e2ad79e",
+  "name": "AnthropicDev",
+  "isDemo": false,
+  "category": "ai-provider",
+  "isSource": false,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

@@ -3,15 +3,15 @@
  "category": "decisionTable",
  "data": {
   "createdAt": "2026-01-30T06:51:51.236Z",
-  "updatedAt": "2026-03-08T08:08:01.239661Z",
+  "updatedAt": "2026-06-16T06:29:26.745832Z",
   "isDeleted": false,
-  "testedAt": "2026-01-30T06:55:38.454Z",
+  "testedAt": "2026-06-16T06:29:26.745Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "9565f4a6-ce72-4205-9742-8c1530a44636",
   "version": "draft",
   "name": "testStringToken",
   "commitId": "commit-f49b435b-fff7-46b5-96fb-61d82235f57f",
-  "status": "draft",
+  "status": "tested",
   "lastVersion": "",
   "isLive": false,
   "commitInfo": {
@@ -31,7 +31,7 @@
  "config": {
   
  },
- "value": "",
+ "query": "",
  "next": "",
  "previous": "",
  "schemaId": ""
@@ -152,7 +152,7 @@
  "returnType": ""
 },
     "rhs_BoUYN7": {
- "value": "Mukul",
+ "value": "a",
  "sourceType": "",
  "name": "",
  "operator": "",
@@ -168,7 +168,7 @@
  "returnType": ""
 },
     "rhs_n8VYjp": {
- "value": "aaa",
+ "value": "aaa1",
  "sourceType": "",
  "name": "",
  "operator": "",
@@ -273,7 +273,11 @@
    "timeout": 0,
    "timeoutAsync": 0,
    "timeoutCron": 0,
-   "styles": null
+   "styles": null,
+   "datamask": {
+    "enableInTest": false,
+    "keys": null
+   }
   },
   "isDemo": false,
   "warnings": [],

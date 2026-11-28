@@ -1,0 +1,673 @@
+{
+ "entityType": "workflow",
+ "data": {
+  "createdAt": "2026-10-28T17:01:27.65Z",
+  "updatedAt": "2026-11-23T07:39:55.914841Z",
+  "isDeleted": false,
+  "testedAt": "2026-11-23T07:39:02.386Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
+  "version": "draft",
+  "name": "wf2",
+  "commitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2026-10-28 17:01:27",
+   "timeStamp": "2026-10-28T17:01:27.650185974Z"
+  },
+  "startNode": "n_Tk8xJk",
+  "description": "",
+  "trigger": {
+   "apiNode": "1",
+   "cronNode": ""
+  },
+  "nodes": [
+   {
+    "position": {
+     "x": 535.19921875,
+     "y": 0
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "1",
+    "type": "trigger",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": {
+      "authType": "private",
+      "cacheEnabled": false,
+      "cacheKeys": "",
+      "durationUnit": "d",
+      "durationValue": 0,
+      "isEnabled": true
+     },
+     "nodeType": "apiTrigger",
+     "entity": "",
+     "entityId": "",
+     "pluginName": "",
+     "status": "",
+     "name": "Trigger",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "trigger",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 535.19921875,
+     "y": 130
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_g82DYT",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "pluginName": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 535.19921875,
+     "y": 410
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_qaqPoD",
+    "type": "workflowNode",
+    "data": {
+     "input": {
+      "userData": {
+ "value": null,
+ "executedValue": null,
+ "name": "userData",
+ "dataType": "json",
+ "source": "globalVar",
+ "attribute": "finalJson",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "error": "",
+      "executionTime": "7ms",
+      "name": "testSwitch",
+      "output": {
+ "key_0": "default",
+ "key_1": {
+ "cartId": "12345",
+ "currency": "USD",
+ "discount": 10,
+ "items": [
+ {
+  "Ages": [
+ 12,
+ 30,
+ 20
+],
+  "Dates": "2025-11-10",
+  "DatesTime": "2025-11-10T11:12:13+05:30",
+  "productId": "p1001",
+  "productName": "Wireless Mouse",
+  "quantity": 2,
+  "totalPrice": 51.98,
+  "unitPrice": 25.99
+ },
+ {
+  "Ages": [
+ 22,
+ 10,
+ 10
+],
+  "Dates": "2025-11-11",
+  "DatesTime": "2025-11-10T12:12:13+05:30",
+  "productId": "p1002",
+  "productName": "Keyboard",
+  "quantity": 1,
+  "totalPrice": 45,
+  "unitPrice": 45
+ }
+],
+ "shipping": 5,
+ "subtotal": 96.98,
+ "tax": 7.76,
+ "total": 99.74,
+ "userId": "u001"
+}
+},
+      "version": "draft"
+     },
+     "settings": {
+      "errorContinue": false,
+      "timeout": 10,
+      "timeoutAsync": 20
+     },
+     "nodeType": "workflowNode",
+     "entity": "workflow",
+     "entityId": "db699e03-5882-4f88-a880-928e9c810a22",
+     "pluginName": "",
+     "status": "success",
+     "name": "testSwitch",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "workflow",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 535.19921875,
+     "y": 540
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_iwgExl",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "pluginName": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 535.19921875,
+     "y": 615
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_Yld2Nn",
+    "type": "workflowNode",
+    "data": {
+     "input": {
+      "a": {
+ "value": null,
+ "executedValue": null,
+ "name": "a",
+ "dataType": "list",
+ "source": "globalVar",
+ "attribute": "b",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "b": {
+ "value": null,
+ "executedValue": null,
+ "name": "b",
+ "dataType": "json",
+ "source": "globalVar",
+ "attribute": "finalJson",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "error": "",
+      "executionTime": "5ms",
+      "name": "wf1",
+      "output": {
+ "code": 10,
+ "setvar": {
+ "a": 0,
+ "key_2": 0
+},
+ "setvar1": {
+ "key_0": "Value"
+}
+},
+      "version": "0.10"
+     },
+     "settings": {
+      "errorContinue": false,
+      "timeout": 10,
+      "timeoutAsync": 20
+     },
+     "nodeType": "workflowNode",
+     "entity": "workflow",
+     "entityId": "f0017395-1cff-468d-81ec-35907f871a6c",
+     "pluginName": "",
+     "status": "success",
+     "name": "wf1",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "workflow",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 535.19921875,
+     "y": 745
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_uzRcaY",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "pluginName": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 535.19921875,
+     "y": 205
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_Tk8xJk",
+    "type": "setVarNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": {
+      "errorContinue": false
+     },
+     "nodeType": "setVarNode",
+     "entity": "setVariableNode",
+     "entityId": "n_Tk8xJk",
+     "pluginName": "",
+     "status": "",
+     "name": "SetVariable",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "setVariable",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 535.19921875,
+     "y": 335
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_qlu33o",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "pluginName": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   }
+  ],
+  "edges": [
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_vlXKk2",
+    "markerEnd": "",
+    "label": "",
+    "source": "1",
+    "target": "n_g82DYT",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_rB8A7Y",
+    "markerEnd": "",
+    "label": "",
+    "source": "n_qaqPoD",
+    "target": "n_iwgExl",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_0TovwR",
+    "markerEnd": "",
+    "label": "",
+    "source": "n_Yld2Nn",
+    "target": "n_uzRcaY",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_6eITt2",
+    "markerEnd": "",
+    "label": "",
+    "source": "n_iwgExl",
+    "target": "n_Yld2Nn",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_hKzSHX",
+    "markerEnd": "",
+    "label": "",
+    "source": "n_qlu33o",
+    "target": "n_qaqPoD",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_rNswkm",
+    "markerEnd": "",
+    "label": "",
+    "source": "n_Tk8xJk",
+    "target": "n_qlu33o",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_fQb6Nn",
+    "markerEnd": "",
+    "label": "",
+    "source": "n_g82DYT",
+    "target": "n_Tk8xJk",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   }
+  ],
+  "isEnabled": true,
+  "settings": {
+   "auditIO": null,
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "datamask": {
+    "enableInTest": false,
+    "keys": null
+   }
+  },
+  "comment": "",
+  "isDemo": false
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-03T06:43:22.613225Z",
+   "updatedAt": "2026-11-23T07:39:55.929704Z",
+   "entityCommitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
+   "entityType": "workflow",
+   "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
+   "entityVersion": "draft",
+   "entityNodeId": "n_qaqPoD",
+   "dependencyType": "workflow",
+   "dependencyId": "db699e03-5882-4f88-a880-928e9c810a22",
+   "dependencyVersion": "draft"
+  },
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-03T06:43:43.281898Z",
+   "updatedAt": "2026-11-23T07:39:55.92887Z",
+   "entityCommitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
+   "entityType": "workflow",
+   "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
+   "entityVersion": "draft",
+   "entityNodeId": "n_Yld2Nn",
+   "dependencyType": "workflow",
+   "dependencyId": "f0017395-1cff-468d-81ec-35907f871a6c",
+   "dependencyVersion": "draft"
+  },
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-03T06:43:55.231414Z",
+   "updatedAt": "2026-11-23T07:39:55.927951Z",
+   "entityCommitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
+   "entityType": "workflow",
+   "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
+   "entityVersion": "draft",
+   "entityNodeId": "b",
+   "dependencyType": "variable",
+   "dependencyId": "65eaf294f5170281910b99d9",
+   "dependencyVersion": "live"
+  },
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-03T06:43:29.615078Z",
+   "updatedAt": "2026-11-23T07:39:55.926493Z",
+   "entityCommitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
+   "entityType": "workflow",
+   "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
+   "entityVersion": "draft",
+   "entityNodeId": "finalJson",
+   "dependencyType": "variable",
+   "dependencyId": "ebd79b3b-f2cc-4fde-a770-ca63e554428f",
+   "dependencyVersion": "live"
+  }
+ ]
+}

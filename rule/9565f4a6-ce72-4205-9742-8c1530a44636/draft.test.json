@@ -1,0 +1,38 @@
+{
+ "entityType": "testcase",
+ "category": "rule",
+ "isList": true,
+ "dataList": [
+  {
+   "createdAt": "2026-06-16T06:32:09.723Z",
+   "updatedAt": "2026-06-16T06:32:09.723Z",
+   "isDeleted": false,
+   "entityId": "4c7438e2-e90e-4e36-901b-63dd80bfad67",
+   "name": "Test 1",
+   "source": "import",
+   "group": [
+    "G1"
+   ],
+   "input": {
+    "ci": {
+     "myName": {
+ "value": "Mukul1"
+}
+    }
+   },
+   "output": {
+    "action": {
+ 
+},
+    "additionalOutput": {
+ 
+},
+    "output": [
+ {
+  
+ }
+]
+   }
+  }
+ ]
+}

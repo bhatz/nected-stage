@@ -2,15 +2,15 @@
  "entityType": "workflow",
  "data": {
   "createdAt": "2025-10-24T10:38:09.287Z",
-  "updatedAt": "2025-12-17T11:55:02.962114Z",
+  "updatedAt": "2026-05-08T18:53:00.797084Z",
   "isDeleted": false,
-  "testedAt": "2025-12-17T11:55:02.961Z",
+  "testedAt": "2026-05-08T18:53:00.796Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "85eb8456-8e37-4f5f-bd8a-51e109916c56",
   "version": "draft",
   "name": "calculate_incentive_copy",
   "commitId": "commit-49d76afe-3e94-4609-8aef-31a44d03004f",
-  "status": "tested",
+  "status": "draft",
   "lastVersion": "",
   "isLive": false,
   "commitInfo": {
@@ -89,6 +89,7 @@
      "nodeType": "apiTrigger",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "Trigger",
      "rootId": "",
@@ -103,6 +104,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "trigger",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -125,6 +128,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "",
@@ -139,6 +143,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -194,42 +200,8 @@
      },
      "output": null,
      "executedValue": {
-      "error": "",
-      "executionTime": "33ms",
-      "output": [
- {
-  "designation": "Manager",
-  "id": 1,
-  "manager_id": null,
-  "name": "Vikas",
-  "status": "active",
-  "store_id": 1
- },
- {
-  "designation": "Staff",
-  "id": 3,
-  "manager_id": 1,
-  "name": "Sumit",
-  "status": "active",
-  "store_id": 1
- },
- {
-  "designation": "Staff",
-  "id": 4,
-  "manager_id": 1,
-  "name": "Adesh",
-  "status": "active",
-  "store_id": 1
- },
- {
-  "designation": "Staff",
-  "id": 2,
-  "manager_id": 1,
-  "name": "Ajay",
-  "status": "active",
-  "store_id": 1
- }
-]
+      "error": "crypto/rsa: decryption error",
+      "output": null
      },
      "settings": {
       "cacheEnabled": false,
@@ -242,7 +214,8 @@
      "nodeType": "dbNode",
      "entity": "connector",
      "entityId": "65c4c42efe7afdaf39a7bed5",
-     "status": "success",
+     "pluginName": "",
+     "status": "error",
      "name": "getEmployees",
      "rootId": "",
      "sourceId": null,
@@ -256,7 +229,9 @@
      "switcher": null,
      "conditions": null,
      "blockName": "postgres",
-     "testedAt": "2025-12-17T11:55:02.961Z"
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "2026-05-08T18:53:00.796Z"
     },
     "draggable": false
    },
@@ -278,6 +253,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "",
@@ -292,6 +268,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -463,6 +441,7 @@
      "nodeType": "loopNode",
      "entity": "loop",
      "entityId": "node_m5np8ei5n9y3bzy2j3p",
+     "pluginName": "",
      "status": "success",
      "name": "LoopBlock",
      "rootId": "",
@@ -477,6 +456,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "loopBlock",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "2025-12-17T11:54:57.402Z"
     },
     "draggable": false
@@ -499,6 +480,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -513,6 +495,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -535,6 +519,7 @@
      "nodeType": "loopDoneNode",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "loopDoneNode",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -549,6 +534,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -571,6 +558,7 @@
      "nodeType": "reverseArrowNode",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -585,6 +573,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -665,6 +655,7 @@
      "nodeType": "dbNode",
      "entity": "connector",
      "entityId": "65c4c42efe7afdaf39a7bed5",
+     "pluginName": "",
      "status": "success",
      "name": "getEmployeeActivity",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -679,6 +670,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "postgres",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "2025-12-17T11:54:57.402Z"
     },
     "draggable": false
@@ -701,6 +694,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -715,6 +709,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -834,6 +830,7 @@
      "nodeType": "dtNode",
      "entity": "rule",
      "entityId": "88856995-5ae4-4101-a420-0389b6fb2c9e",
+     "pluginName": "",
      "status": "success",
      "name": "process_incentive",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -848,6 +845,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "decisionTable",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "2025-12-17T11:54:57.402Z"
     },
     "draggable": false
@@ -870,6 +869,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -884,6 +884,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -962,6 +964,7 @@
      "nodeType": "dbNode",
      "entity": "connector",
      "entityId": "65c4c42efe7afdaf39a7bed5",
+     "pluginName": "",
      "status": "success",
      "name": "postgres2",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -976,6 +979,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "postgres",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "2025-12-17T11:54:57.402Z"
     },
     "draggable": false
@@ -998,6 +1003,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "node_m5np8ei5n9y3bzy2j3p",
@@ -1012,6 +1018,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -1103,6 +1111,7 @@
      "nodeType": "responseNode",
      "entity": "responseNode",
      "entityId": "node_m5nq3kkrsakh83u3tq",
+     "pluginName": "",
      "status": "success",
      "name": "Response",
      "rootId": "",
@@ -1117,6 +1126,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "response",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "2025-12-17T11:54:27.276Z"
     },
     "draggable": false
@@ -1139,6 +1150,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "",
@@ -1153,6 +1165,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -1452,9 +1466,13 @@
   "settings": {
    "auditIO": null,
    "timezone": "",
-   "dateFormat": "",
+   "dateFormat": "in",
    "timeout": 0,
-   "timeoutAsync": 0
+   "timeoutAsync": 0,
+   "datamask": {
+    "enableInTest": false,
+    "keys": null
+   }
   },
   "comment": "",
   "isDemo": false
@@ -1511,6 +1529,24 @@
    "dependencyType": "connector",
    "dependencyId": "65c4c42efe7afdaf39a7bed5",
    "dependencyVersion": "live"
+  }
+ ],
+ "entityTags": [
+  {
+   "isDeleted": false,
+   "createdAt": "2025-12-17T13:26:33.116937Z",
+   "updatedAt": "2025-12-17T13:56:07.238767Z",
+   "entityType": "workflow",
+   "entityId": "85eb8456-8e37-4f5f-bd8a-51e109916c56",
+   "tagId": "ea76d2d3-3612-4517-9a06-88353e4007d8"
+  },
+  {
+   "isDeleted": false,
+   "createdAt": "2025-12-17T13:24:21.525599Z",
+   "updatedAt": "2025-12-17T13:56:07.236543Z",
+   "entityType": "workflow",
+   "entityId": "85eb8456-8e37-4f5f-bd8a-51e109916c56",
+   "tagId": "a9e58b80-06c6-4995-bc81-50e88194eb92"
   }
  ]
 }

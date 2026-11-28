@@ -3,9 +3,9 @@
  "category": "decisionTable",
  "data": {
   "createdAt": "2025-10-24T10:28:22.115Z",
-  "updatedAt": "2026-01-30T06:51:10.309211Z",
+  "updatedAt": "2026-06-16T06:29:14.399668Z",
   "isDeleted": false,
-  "testedAt": "2026-01-30T06:51:10.308Z",
+  "testedAt": "2026-06-16T06:29:14.399Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "4425f3ca-6a8f-4242-8e06-f5e244a5e7a0",
   "version": "draft",
@@ -29,7 +29,7 @@
  "sourceType": "",
  "executedValue": "C1",
  "config": null,
- "value": null,
+ "query": null,
  "next": "",
  "previous": "risk_band",
  "schemaId": "96212600-2716-4143-bcfa-b34b89b7cf03"
@@ -44,7 +44,7 @@
  "sourceType": "",
  "executedValue": "R1",
  "config": null,
- "value": null,
+ "query": null,
  "next": "Segment",
  "previous": "",
  "schemaId": "b51c2ce7-94ce-4d0c-89e6-851ae218b0da"
@@ -53,69 +53,76 @@
   "ruleChain": null,
   "decisionTable": {
    "rows": {
-    "g_4QABkq": {
- "nextId": "",
- "prevId": "rule_mbern4sekpyn9ccwtfn",
- "firstOutputData": "output_TJQlX9",
- "isEnabled": true
-},
     "rule_01": {
  "nextId": "rule_mberl6n3q9e2f7f7vgh",
  "prevId": "",
  "firstOutputData": "output_mberkm09p8uy7ojw26k",
- "isEnabled": true
+ "isEnabled": true,
+ "annotation": ""
 },
     "rule_mberl6n3q9e2f7f7vgh": {
  "nextId": "rule_mberl7gruoyj7ruc6m",
  "prevId": "rule_01",
  "firstOutputData": "output_mberl6n3x8h1q6wziuh",
- "isEnabled": true
+ "isEnabled": true,
+ "annotation": ""
 },
     "rule_mberl7gruoyj7ruc6m": {
  "nextId": "rule_mberlmvylegpmb2k96",
  "prevId": "rule_mberl6n3q9e2f7f7vgh",
  "firstOutputData": "output_mberl7gr9ludhdx07v",
- "isEnabled": true
+ "isEnabled": true,
+ "annotation": ""
 },
     "rule_mberlmvylegpmb2k96": {
  "nextId": "rule_mbf5j6r9v1rxerxj4jn",
  "prevId": "rule_mberl7gruoyj7ruc6m",
  "firstOutputData": "output_mberlmvy9zwdirxkjfv",
- "isEnabled": true
+ "isEnabled": true,
+ "annotation": ""
 },
     "rule_mberms8qttb3tucx4mj": {
  "nextId": "rule_mbf5idx7vm80rddxv5g",
  "prevId": "rule_mbf5j6r9v1rxerxj4jn",
  "firstOutputData": "output_mberms8rss5175qo4n",
- "isEnabled": true
+ "isEnabled": true,
+ "annotation": ""
 },
     "rule_mbern4sekpyn9ccwtfn": {
- "nextId": "g_4QABkq",
+ "nextId": "",
  "prevId": "rule_mbf5idx7vm80rddxv5g",
  "firstOutputData": "output_mbern4seuw22qs3oup",
- "isEnabled": true
+ "isEnabled": true,
+ "annotation": ""
 },
     "rule_mbf5idx7vm80rddxv5g": {
  "nextId": "rule_mbern4sekpyn9ccwtfn",
  "prevId": "rule_mberms8qttb3tucx4mj",
  "firstOutputData": "output_mbf5idx7z6co4zmef6",
- "isEnabled": true
+ "isEnabled": true,
+ "annotation": ""
 },
     "rule_mbf5j6r9v1rxerxj4jn": {
  "nextId": "rule_mberms8qttb3tucx4mj",
  "prevId": "rule_mberlmvylegpmb2k96",
  "firstOutputData": "output_mbf5j6r9yw8oi97djqk",
- "isEnabled": true
+ "isEnabled": true,
+ "annotation": ""
 }
    },
    "properties": {
+    "param_QCsyZE": {
+ "nextId": "",
+ "prevId": "rule_mberiiiqjp0p7165e87",
+ "type": "simpleCondition"
+},
     "rule_03": {
  "nextId": "rule_mberiiiqjp0p7165e87",
  "prevId": "",
  "type": "simpleCondition"
 },
     "rule_mberiiiqjp0p7165e87": {
- "nextId": "",
+ "nextId": "param_QCsyZE",
  "prevId": "rule_03",
  "type": "simpleCondition"
 }
@@ -137,24 +144,13 @@
   "action": {
    "then": {
     "outputData": {
-     "output_TJQlX9": {
- "name": "pricing_tier",
- "dataType": "string",
- "returnType": "",
- "value": "P9",
- "next": "",
- "executedValue": "P9",
- "attribute": "",
- "source": "",
- "schemaId": ""
-},
      "output_mberkm09p8uy7ojw26k": {
  "name": "pricing_tier",
  "dataType": "string",
  "returnType": "",
- "value": "P1 {{.customInput.Segment}}",
+ "value": "P1",
  "next": "",
- "executedValue": "P1 {{.customInput.Segment}}",
+ "executedValue": "P1",
  "attribute": "",
  "source": "",
  "schemaId": ""
@@ -252,56 +248,179 @@
   },
   "conditions": {
    "nodes": {
-    "c_GVI1V9": {
- "value": null,
- "sourceType": "",
- "name": "Any",
- "operator": "any",
- "dataType": "string",
- "nodeType": "condition",
- "attribute": "",
- "query": "",
- "parent": "g_4QABkq",
- "children": null,
- "leftNode": [
-  "rule_mberiiiqjp0p7165e87"
- ],
- "rightNode": null,
- "siblingIndex": 1,
- "returnType": ""
-},
-    "c_zJl9VX": {
- "value": null,
- "sourceType": "",
- "name": "Any",
- "operator": "any",
- "dataType": "string",
- "nodeType": "condition",
- "attribute": "",
- "query": "",
- "parent": "g_4QABkq",
- "children": null,
- "leftNode": [
-  "rule_03"
- ],
- "rightNode": null,
- "siblingIndex": 1,
- "returnType": ""
-},
-    "g_4QABkq": {
- "value": null,
+    "c_0qHaMA": {
+ "value": "",
  "sourceType": "",
  "name": "",
- "operator": "and",
- "dataType": "",
- "nodeType": "group",
+ "operator": "any",
+ "dataType": "dateTime",
+ "nodeType": "condition",
  "attribute": "",
  "query": "",
- "parent": "",
- "children": [
-  "c_zJl9VX",
-  "c_GVI1V9"
+ "parent": "rule_mbern4sekpyn9ccwtfn",
+ "children": null,
+ "leftNode": [
+  "param_QCsyZE"
  ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "c_1btSiC": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mberms8qttb3tucx4mj",
+ "children": null,
+ "leftNode": [
+  "param_QCsyZE"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "c_1nc2Mj": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mberlmvylegpmb2k96",
+ "children": null,
+ "leftNode": [
+  "param_QCsyZE"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "c_6JtpjM": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mberl7gruoyj7ruc6m",
+ "children": null,
+ "leftNode": [
+  "param_QCsyZE"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "c_7vZzI5": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mbf5j6r9v1rxerxj4jn",
+ "children": null,
+ "leftNode": [
+  "param_QCsyZE"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "c_CbWOY2": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mbf5idx7vm80rddxv5g",
+ "children": null,
+ "leftNode": [
+  "param_QCsyZE"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "c_SduumU": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "param_QCsyZE"
+ ],
+ "rightNode": [
+  "rhs_ZFmCWQ"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "c_hARYJz": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mberl6n3q9e2f7f7vgh",
+ "children": null,
+ "leftNode": [
+  "param_QCsyZE"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "param_QCsyZE": {
+ "value": null,
+ "sourceType": "systemVar",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "params",
+ "attribute": "CurrentTime",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rhs_ZFmCWQ": {
+ "value": "2026-05-11T00:00:00+05:30",
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "c_SduumU",
+ "children": null,
  "leftNode": null,
  "rightNode": null,
  "siblingIndex": 1,
@@ -319,7 +438,8 @@
  "parent": "",
  "children": [
   "rule_02",
-  "rule_mberiiirgha0agnttf6"
+  "rule_mberiiirgha0agnttf6",
+  "c_SduumU"
  ],
  "leftNode": null,
  "rightNode": null,
@@ -482,7 +602,8 @@
  "parent": "",
  "children": [
   "rule_mberl6n3o6qd9xsb0u",
-  "rule_mberl6n3s316j4s48un"
+  "rule_mberl6n3s316j4s48un",
+  "c_hARYJz"
  ],
  "leftNode": null,
  "rightNode": null,
@@ -541,7 +662,8 @@
  "parent": "",
  "children": [
   "rule_mberl7grzzyzhsbsq5d",
-  "rule_mberl7grf4sy13of1e"
+  "rule_mberl7grf4sy13of1e",
+  "c_6JtpjM"
  ],
  "leftNode": null,
  "rightNode": null,
@@ -639,7 +761,7 @@
  "returnType": ""
 },
     "rule_mberlmvybcpuedpf9do": {
- "value": "R4",
+ "value": "R1",
  "sourceType": "",
  "name": "",
  "operator": "",
@@ -666,7 +788,8 @@
  "parent": "",
  "children": [
   "rule_mberlmvy3vtzn8h9mrn",
-  "rule_mberlmvynqliyuria4h"
+  "rule_mberlmvynqliyuria4h",
+  "c_1nc2Mj"
  ],
  "leftNode": null,
  "rightNode": null,
@@ -759,7 +882,8 @@
  "parent": "",
  "children": [
   "rule_mberms8qfhvqh1tafa",
-  "rule_mberms8rmgyvgp6ij7"
+  "rule_mberms8rmgyvgp6ij7",
+  "c_1btSiC"
  ],
  "leftNode": null,
  "rightNode": null,
@@ -835,7 +959,8 @@
  "parent": "",
  "children": [
   "rule_mbern4seg6jq0vcx73t",
-  "rule_mbern4sevidbaw56v8q"
+  "rule_mbern4sevidbaw56v8q",
+  "c_0qHaMA"
  ],
  "leftNode": null,
  "rightNode": null,
@@ -928,7 +1053,8 @@
  "parent": "",
  "children": [
   "rule_mbf5idx7dboq3jwqykv",
-  "rule_mbf5idx7gvxwf8fty7q"
+  "rule_mbf5idx7gvxwf8fty7q",
+  "c_CbWOY2"
  ],
  "leftNode": null,
  "rightNode": null,
@@ -986,7 +1112,8 @@
  "parent": "",
  "children": [
   "rule_mbf5j6r9v7cbz0as3u",
-  "rule_mbf5j6r91cfy258gfao"
+  "rule_mbf5j6r91cfy258gfao",
+  "c_7vZzI5"
  ],
  "leftNode": null,
  "rightNode": null,
@@ -1083,7 +1210,11 @@
    "timeout": 0,
    "timeoutAsync": 0,
    "timeoutCron": 0,
-   "styles": null
+   "styles": null,
+   "datamask": {
+    "enableInTest": false,
+    "keys": null
+   }
   },
   "isDemo": false,
   "warnings": [],
@@ -1093,7 +1224,7 @@
   {
    "isDeleted": false,
    "createdAt": "2025-10-24T10:28:22.181107Z",
-   "updatedAt": "2026-01-30T06:51:08.48707Z",
+   "updatedAt": "2026-05-07T09:09:07.877359Z",
    "entityCommitId": "commit-97b696f3-70ee-42bb-843d-c97c3d11f897",
    "entityType": "rule",
    "entityId": "4425f3ca-6a8f-4242-8e06-f5e244a5e7a0",
@@ -1106,7 +1237,7 @@
   {
    "isDeleted": false,
    "createdAt": "2025-10-24T10:28:22.180042Z",
-   "updatedAt": "2026-01-30T06:51:08.485984Z",
+   "updatedAt": "2026-05-07T09:09:07.876549Z",
    "entityCommitId": "commit-97b696f3-70ee-42bb-843d-c97c3d11f897",
    "entityType": "rule",
    "entityId": "4425f3ca-6a8f-4242-8e06-f5e244a5e7a0",
@@ -1119,7 +1250,7 @@
   {
    "isDeleted": false,
    "createdAt": "2025-10-24T10:28:22.177802Z",
-   "updatedAt": "2026-01-30T06:51:08.483637Z",
+   "updatedAt": "2026-05-07T09:09:07.875814Z",
    "entityCommitId": "commit-97b696f3-70ee-42bb-843d-c97c3d11f897",
    "entityType": "rule",
    "entityId": "4425f3ca-6a8f-4242-8e06-f5e244a5e7a0",
