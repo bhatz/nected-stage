@@ -2,9 +2,9 @@
  "entityType": "workflow",
  "data": {
   "createdAt": "2025-12-17T13:43:07.049Z",
-  "updatedAt": "2026-10-13T07:29:14.361727Z",
+  "updatedAt": "2026-11-28T12:44:44.733492Z",
   "isDeleted": false,
-  "testedAt": "2026-10-13T07:29:14.361Z",
+  "testedAt": "2026-11-28T12:44:44.733Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "db699e03-5882-4f88-a880-928e9c810a22",
   "version": "draft",
@@ -187,6 +187,29 @@
      },
      "output": null,
      "executedValue": {
+      "conditions": {
+ "condition_mbjmi8ugpfu3ii9347i": [
+ true
+],
+ "condition_mbjmijqqwv5owuujwo": [
+ true
+],
+ "group_mbjmi8ugjjx02bi1nib": [
+ true
+],
+ "lhs_mbjmi8ug2dagwpxmgki": [
+ "Brittany Davis"
+],
+ "lhs_mbjmijqqidzn03472sg": [
+ "Bernita.Konopelski91@hotmail.com"
+],
+ "rhs_mbjmig6a7ty7sivr0g": [
+ "a"
+],
+ "rhs_mbjmiqftsu8m47f7rns": [
+ "a"
+]
+},
       "error": "",
       "executionTime": "0ns",
       "output": {
@@ -457,7 +480,7 @@
      "blockName": "switchBlock",
      "mcpServers": null,
      "branches": null,
-     "testedAt": "2026-10-13T07:29:14.361Z"
+     "testedAt": "2026-11-28T12:44:44.733Z"
     },
     "draggable": false
    },
@@ -761,7 +784,7 @@
      "blockName": "response",
      "mcpServers": null,
      "branches": null,
-     "testedAt": "2026-10-13T07:29:14.361Z"
+     "testedAt": "2026-11-28T12:44:44.733Z"
     },
     "draggable": false
    },

@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "oracle",
+ "data": {
+  "createdAt": "2026-11-28T12:53:50.105Z",
+  "updatedAt": "2026-11-28T12:56:12.719583Z",
+  "isDeleted": false,
+  "entityId": "58e31a6a-ba8a-4186-9c92-3c45a623dd33",
+  "name": "oracleInternal",
+  "isDemo": false,
+  "category": "database",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

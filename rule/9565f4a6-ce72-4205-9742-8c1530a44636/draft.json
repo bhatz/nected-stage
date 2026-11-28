@@ -3,9 +3,9 @@
  "category": "decisionTable",
  "data": {
   "createdAt": "2026-01-30T06:51:51.236Z",
-  "updatedAt": "2026-06-16T06:29:26.745832Z",
+  "updatedAt": "2026-11-28T12:44:31.014163Z",
   "isDeleted": false,
-  "testedAt": "2026-06-16T06:29:26.745Z",
+  "testedAt": "2026-11-28T12:44:31.013Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "9565f4a6-ce72-4205-9742-8c1530a44636",
   "version": "draft",
@@ -268,7 +268,7 @@
     },
     "CacheKeys": ""
    },
-   "timezone": "",
+   "timezone": "Asia/Calcutta",
    "dateFormat": "in",
    "timeout": 0,
    "timeoutAsync": 0,

@@ -2,9 +2,9 @@
  "entityType": "workflow",
  "data": {
   "createdAt": "2025-10-15T08:01:13.718Z",
-  "updatedAt": "2025-12-16T17:54:09.472923Z",
+  "updatedAt": "2026-11-28T12:45:29.209278Z",
   "isDeleted": false,
-  "testedAt": "2025-12-16T17:54:09.472Z",
+  "testedAt": "2026-11-28T12:45:29.208Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "4959e86d-6103-443e-bf28-f195ff8b299c",
   "version": "draft",
@@ -26,7 +26,7 @@
   "nodes": [
    {
     "position": {
-     "x": 598.19921875,
+     "x": 608,
      "y": 0
     },
     "style": null,
@@ -49,6 +49,7 @@
      "nodeType": "apiTrigger",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "Trigger",
      "rootId": "",
@@ -63,13 +64,15 @@
      "switcher": null,
      "conditions": null,
      "blockName": "trigger",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
    },
    {
     "position": {
-     "x": 598.19921875,
+     "x": 608,
      "y": 130
     },
     "style": null,
@@ -85,6 +88,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "",
@@ -99,13 +103,15 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
    },
    {
     "position": {
-     "x": 598.19921875,
+     "x": 608,
      "y": 205
     },
     "style": null,
@@ -170,10 +176,28 @@
  "schemaId": ""
 },
       "model": {
- "value": "gpt-4",
+ "value": "gpt-5",
+ "executedValue": "gpt-5",
+ "name": "",
+ "dataType": "string",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "systemPrompt": {
+ "value": "You are a helpful AI assistant. Provide accurate, concise, and helpful responses.",
  "executedValue": null,
  "name": "",
- "dataType": "",
+ "dataType": "string",
  "source": "",
  "attribute": "",
  "keySource": "",
@@ -191,12 +215,11 @@
      "output": null,
      "executedValue": {
       "error": "",
-      "executionTime": "3300ms",
+      "executionTime": "13.34s",
       "output": {
- "metadata": null,
- "processing_time": 3.2179999999934807,
- "ref_id": "4086aa94-1bd3-44b2-bd00-163d6cc4c6fe",
- "response": "Why don't wolves play hide and seek in Thailand and Singapore?\n\nBecause good luck hiding when you're the only wolf around!"
+ "processing_time": 13.273999999999432,
+ "ref_id": "7a69cd67-4d84-475f-befb-e4351b00ce68",
+ "response": "A lone wolf touring Thailand and Singapore never got lonely—Thailand had night markets to wolf down, and in Singapore he just followed the longest queue and instantly found a pack."
 }
      },
      "settings": {
@@ -215,6 +238,7 @@
      "nodeType": "aiAgentNode",
      "entity": "connector",
      "entityId": "e2bae7f6-188c-4580-9e92-5dd990bf687e",
+     "pluginName": "",
      "status": "success",
      "name": "aiChatResponseNode",
      "rootId": "",
@@ -229,13 +253,15 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
-     "testedAt": "2025-12-16T17:54:09.471Z"
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "2026-11-28T12:45:29.208Z"
     },
     "draggable": false
    },
    {
     "position": {
-     "x": 598.19921875,
+     "x": 608,
      "y": 335
     },
     "style": null,
@@ -251,6 +277,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "",
@@ -265,13 +292,15 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
    },
    {
     "position": {
-     "x": 598.19921875,
+     "x": 608,
      "y": 410
     },
     "style": null,
@@ -513,6 +542,7 @@
      "nodeType": "aiAgentNode",
      "entity": "connector",
      "entityId": "e2bae7f6-188c-4580-9e92-5dd990bf687e",
+     "pluginName": "",
      "status": "success",
      "name": "aiDocClassifierNode",
      "rootId": "",
@@ -527,13 +557,15 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
-     "testedAt": "2025-12-16T17:54:09.472Z"
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
    },
    {
     "position": {
-     "x": 598.19921875,
+     "x": 608,
      "y": 540
     },
     "style": null,
@@ -549,6 +581,7 @@
      "nodeType": "addNodeMd",
      "entity": "",
      "entityId": "",
+     "pluginName": "",
      "status": "",
      "name": "",
      "rootId": "",
@@ -563,6 +596,8 @@
      "switcher": null,
      "conditions": null,
      "blockName": "",
+     "mcpServers": null,
+     "branches": null,
      "testedAt": "0001-01-01T00:00:00Z"
     },
     "draggable": false
@@ -663,10 +698,14 @@
   "isEnabled": true,
   "settings": {
    "auditIO": null,
-   "timezone": "",
-   "dateFormat": "",
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "us",
    "timeout": 0,
-   "timeoutAsync": 0
+   "timeoutAsync": 0,
+   "datamask": {
+    "enableInTest": false,
+    "keys": null
+   }
   },
   "comment": "",
   "isDemo": false
@@ -675,7 +714,7 @@
   {
    "isDeleted": false,
    "createdAt": "2025-10-16T09:06:47.18824Z",
-   "updatedAt": "2025-10-16T09:13:19.209722Z",
+   "updatedAt": "2026-11-28T12:45:15.634079Z",
    "entityCommitId": "commit-a80c7f26-e14c-402f-a3af-074f081001dc",
    "entityType": "workflow",
    "entityId": "4959e86d-6103-443e-bf28-f195ff8b299c",
@@ -687,21 +726,8 @@
   },
   {
    "isDeleted": false,
-   "createdAt": "2025-10-15T18:20:20.806785Z",
-   "updatedAt": "2025-10-16T09:13:19.21062Z",
-   "entityCommitId": "commit-a80c7f26-e14c-402f-a3af-074f081001dc",
-   "entityType": "workflow",
-   "entityId": "4959e86d-6103-443e-bf28-f195ff8b299c",
-   "entityVersion": "draft",
-   "entityNodeId": "Countries",
-   "dependencyType": "variable",
-   "dependencyId": "645c686c4bad076753850d07",
-   "dependencyVersion": "live"
-  },
-  {
-   "isDeleted": false,
    "createdAt": "2025-10-15T18:20:20.804127Z",
-   "updatedAt": "2025-10-16T09:13:19.2082Z",
+   "updatedAt": "2026-11-28T12:45:15.633482Z",
    "entityCommitId": "commit-a80c7f26-e14c-402f-a3af-074f081001dc",
    "entityType": "workflow",
    "entityId": "4959e86d-6103-443e-bf28-f195ff8b299c",
@@ -709,6 +735,19 @@
    "entityNodeId": "n_t7W25y",
    "dependencyType": "connector",
    "dependencyId": "e2bae7f6-188c-4580-9e92-5dd990bf687e",
+   "dependencyVersion": "live"
+  },
+  {
+   "isDeleted": false,
+   "createdAt": "2025-10-15T18:20:20.806785Z",
+   "updatedAt": "2026-11-28T12:45:15.632515Z",
+   "entityCommitId": "commit-a80c7f26-e14c-402f-a3af-074f081001dc",
+   "entityType": "workflow",
+   "entityId": "4959e86d-6103-443e-bf28-f195ff8b299c",
+   "entityVersion": "draft",
+   "entityNodeId": "Countries",
+   "dependencyType": "variable",
+   "dependencyId": "645c686c4bad076753850d07",
    "dependencyVersion": "live"
   }
  ]

@@ -2,22 +2,22 @@
  "entityType": "workflow",
  "data": {
   "createdAt": "2026-10-28T17:01:27.65Z",
-  "updatedAt": "2026-11-23T07:39:55.914841Z",
+  "updatedAt": "2026-11-28T12:17:36.18139Z",
   "isDeleted": false,
-  "testedAt": "2026-11-23T07:39:02.386Z",
+  "testedAt": "2026-11-28T12:17:36.18Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
   "version": "draft",
   "name": "wf2",
   "commitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
-  "status": "draft",
+  "status": "tested",
   "lastVersion": "",
   "isLive": false,
   "commitInfo": {
    "title": "Created at 2026-10-28 17:01:27",
    "timeStamp": "2026-10-28T17:01:27.650185974Z"
   },
-  "startNode": "n_Tk8xJk",
+  "startNode": "n_qaqPoD",
   "description": "",
   "trigger": {
    "apiNode": "1",
@@ -112,7 +112,7 @@
    {
     "position": {
      "x": 535.19921875,
-     "y": 410
+     "y": 205
     },
     "style": null,
     "sourcePosition": "bottom",
@@ -143,7 +143,7 @@
      "output": null,
      "executedValue": {
       "error": "",
-      "executionTime": "7ms",
+      "executionTime": "10ms",
       "name": "testSwitch",
       "output": {
  "key_0": "default",
@@ -215,14 +215,14 @@
      "blockName": "workflow",
      "mcpServers": null,
      "branches": null,
-     "testedAt": "0001-01-01T00:00:00Z"
+     "testedAt": "2026-11-28T12:17:36.18Z"
     },
     "draggable": false
    },
    {
     "position": {
      "x": 535.19921875,
-     "y": 540
+     "y": 335
     },
     "style": null,
     "sourcePosition": "bottom",
@@ -261,7 +261,7 @@
    {
     "position": {
      "x": 535.19921875,
-     "y": 615
+     "y": 410
     },
     "style": null,
     "sourcePosition": "bottom",
@@ -310,7 +310,7 @@
      "output": null,
      "executedValue": {
       "error": "",
-      "executionTime": "5ms",
+      "executionTime": "9ms",
       "name": "wf1",
       "output": {
  "code": 10,
@@ -349,99 +349,19 @@
      "blockName": "workflow",
      "mcpServers": null,
      "branches": null,
-     "testedAt": "0001-01-01T00:00:00Z"
+     "testedAt": "2026-11-28T12:17:36.18Z"
     },
     "draggable": false
    },
    {
     "position": {
      "x": 535.19921875,
-     "y": 745
+     "y": 540
     },
     "style": null,
     "sourcePosition": "bottom",
     "targetPosition": "top",
     "id": "n_uzRcaY",
-    "type": "addNode",
-    "data": {
-     "input": null,
-     "output": null,
-     "executedValue": null,
-     "settings": null,
-     "nodeType": "addNodeMd",
-     "entity": "",
-     "entityId": "",
-     "pluginName": "",
-     "status": "",
-     "name": "",
-     "rootId": "",
-     "sourceId": null,
-     "isMergeNode": false,
-     "runInLoop": {
-      "status": false,
-      "source": "",
-      "attribute": "",
-      "value": null
-     },
-     "switcher": null,
-     "conditions": null,
-     "blockName": "",
-     "mcpServers": null,
-     "branches": null,
-     "testedAt": "0001-01-01T00:00:00Z"
-    },
-    "draggable": false
-   },
-   {
-    "position": {
-     "x": 535.19921875,
-     "y": 205
-    },
-    "style": null,
-    "sourcePosition": "bottom",
-    "targetPosition": "top",
-    "id": "n_Tk8xJk",
-    "type": "setVarNode",
-    "data": {
-     "input": null,
-     "output": null,
-     "executedValue": null,
-     "settings": {
-      "errorContinue": false
-     },
-     "nodeType": "setVarNode",
-     "entity": "setVariableNode",
-     "entityId": "n_Tk8xJk",
-     "pluginName": "",
-     "status": "",
-     "name": "SetVariable",
-     "rootId": "",
-     "sourceId": null,
-     "isMergeNode": false,
-     "runInLoop": {
-      "status": false,
-      "source": "",
-      "attribute": "",
-      "value": null
-     },
-     "switcher": null,
-     "conditions": null,
-     "blockName": "setVariable",
-     "mcpServers": null,
-     "branches": null,
-     "testedAt": "0001-01-01T00:00:00Z"
-    },
-    "draggable": false
-   },
-   {
-    "position": {
-     "x": 535.19921875,
-     "y": 335
-    },
-    "style": null,
-    "sourcePosition": "bottom",
-    "targetPosition": "top",
-    "id": "n_qlu33o",
     "type": "addNode",
     "data": {
      "input": null,
@@ -551,47 +471,11 @@
      "stroke": "gray",
      "strokeWidth": 1
     },
-    "id": "e_hKzSHX",
-    "markerEnd": "",
-    "label": "",
-    "source": "n_qlu33o",
-    "target": "n_qaqPoD",
-    "data": {
-     "edgeType": "then",
-     "pathId": ""
-    },
-    "type": "smoothEdge",
-    "sourceHandle": "",
-    "animated": false
-   },
-   {
-    "style": {
-     "stroke": "gray",
-     "strokeWidth": 1
-    },
-    "id": "e_rNswkm",
-    "markerEnd": "",
-    "label": "",
-    "source": "n_Tk8xJk",
-    "target": "n_qlu33o",
-    "data": {
-     "edgeType": "then",
-     "pathId": ""
-    },
-    "type": "smoothEdge",
-    "sourceHandle": "",
-    "animated": false
-   },
-   {
-    "style": {
-     "stroke": "gray",
-     "strokeWidth": 1
-    },
     "id": "e_fQb6Nn",
     "markerEnd": "",
     "label": "",
     "source": "n_g82DYT",
-    "target": "n_Tk8xJk",
+    "target": "n_qaqPoD",
     "data": {
      "edgeType": "then",
      "pathId": ""
@@ -604,7 +488,7 @@
   "isEnabled": true,
   "settings": {
    "auditIO": null,
-   "timezone": "",
+   "timezone": "Asia/Calcutta",
    "dateFormat": "in",
    "timeout": 0,
    "timeoutAsync": 0,
@@ -620,7 +504,7 @@
   {
    "isDeleted": false,
    "createdAt": "2026-11-03T06:43:22.613225Z",
-   "updatedAt": "2026-11-23T07:39:55.929704Z",
+   "updatedAt": "2026-11-28T12:17:36.124108Z",
    "entityCommitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
    "entityType": "workflow",
    "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
@@ -633,7 +517,7 @@
   {
    "isDeleted": false,
    "createdAt": "2026-11-03T06:43:43.281898Z",
-   "updatedAt": "2026-11-23T07:39:55.92887Z",
+   "updatedAt": "2026-11-28T12:17:36.123454Z",
    "entityCommitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
    "entityType": "workflow",
    "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
@@ -646,7 +530,7 @@
   {
    "isDeleted": false,
    "createdAt": "2026-11-03T06:43:55.231414Z",
-   "updatedAt": "2026-11-23T07:39:55.927951Z",
+   "updatedAt": "2026-11-28T12:17:36.122658Z",
    "entityCommitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
    "entityType": "workflow",
    "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",
@@ -659,7 +543,7 @@
   {
    "isDeleted": false,
    "createdAt": "2026-11-03T06:43:29.615078Z",
-   "updatedAt": "2026-11-23T07:39:55.926493Z",
+   "updatedAt": "2026-11-28T12:17:36.121811Z",
    "entityCommitId": "commit-158a2fef-55e5-448c-9852-0062bafd9b85",
    "entityType": "workflow",
    "entityId": "9d3d7ba9-bb74-40c0-8af4-c3fa3bef81b6",

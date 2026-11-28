@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "sqlserver",
+ "data": {
+  "createdAt": "2026-11-28T12:36:14.712Z",
+  "updatedAt": "2026-11-28T12:41:18.613646Z",
+  "isDeleted": false,
+  "entityId": "6ae1d521-16c7-4df2-9f79-4c371da79759",
+  "name": "internalMSSQL",
+  "isDemo": false,
+  "category": "database",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": true
+ }
+}
