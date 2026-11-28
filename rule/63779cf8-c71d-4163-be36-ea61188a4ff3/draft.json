@@ -3,15 +3,15 @@
  "category": "ruleSet",
  "data": {
   "createdAt": "2026-01-09T17:41:43.779Z",
-  "updatedAt": "2026-11-23T07:38:51.449104Z",
+  "updatedAt": "2026-11-28T12:16:12.680224Z",
   "isDeleted": false,
-  "testedAt": "2026-11-23T07:38:51.448Z",
+  "testedAt": "2026-11-28T12:16:12.679Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "63779cf8-c71d-4163-be36-ea61188a4ff3",
   "version": "draft",
   "name": "Ruleset1",
   "commitId": "commit-fa19e799-11f0-420a-8ebe-d52e9141e4ba",
-  "status": "draft",
+  "status": "tested",
   "lastVersion": "",
   "isLive": false,
   "commitInfo": {
@@ -28,9 +28,11 @@
  "attribute": "",
  "sourceType": "",
  "executedValue": 5000,
- "config": null,
- "query": null,
- "next": "",
+ "config": {
+  
+ },
+ "query": "",
+ "next": "name",
  "previous": "",
  "schemaId": ""
 },
@@ -46,7 +48,7 @@
  "config": null,
  "query": null,
  "next": "",
- "previous": "",
+ "previous": "Salary",
  "schemaId": ""
 }
   },
@@ -89,7 +91,7 @@
    "nodes": null,
    "startNode": ""
   },
-  "firstCustomInput": "",
+  "firstCustomInput": "Salary",
   "firstRuleChain": "54ddead1-221e-4151-99aa-7016e7574d9b",
   "ruleSetPolicy": "evaluteAll",
   "description": "",
@@ -119,7 +121,7 @@
     },
     "CacheKeys": ""
    },
-   "timezone": "",
+   "timezone": "Asia/Calcutta",
    "dateFormat": "in",
    "timeout": 0,
    "timeoutAsync": 0,
@@ -131,7 +133,35 @@
    }
   },
   "isDemo": false,
-  "warnings": null,
+  "warnings": [],
   "schemaVersion": "0.1.1"
- }
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-28T12:03:35.057781Z",
+   "updatedAt": "2026-11-28T12:15:09.460134Z",
+   "entityCommitId": "commit-fa19e799-11f0-420a-8ebe-d52e9141e4ba",
+   "entityType": "rule",
+   "entityId": "63779cf8-c71d-4163-be36-ea61188a4ff3",
+   "entityVersion": "draft",
+   "entityNodeId": "54ddead1-221e-4151-99aa-7016e7574d9b",
+   "dependencyType": "rule",
+   "dependencyId": "54ddead1-221e-4151-99aa-7016e7574d9b",
+   "dependencyVersion": "draft"
+  },
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-28T12:03:35.060313Z",
+   "updatedAt": "2026-11-28T12:15:09.458771Z",
+   "entityCommitId": "commit-fa19e799-11f0-420a-8ebe-d52e9141e4ba",
+   "entityType": "rule",
+   "entityId": "63779cf8-c71d-4163-be36-ea61188a4ff3",
+   "entityVersion": "draft",
+   "entityNodeId": "28e9a749-0838-41c8-b345-ce8f876458b1",
+   "dependencyType": "rule",
+   "dependencyId": "28e9a749-0838-41c8-b345-ce8f876458b1",
+   "dependencyVersion": "draft"
+  }
+ ]
 }

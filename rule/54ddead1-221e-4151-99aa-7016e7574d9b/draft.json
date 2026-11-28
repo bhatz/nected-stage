@@ -3,15 +3,15 @@
  "category": "simpleRule",
  "data": {
   "createdAt": "2026-01-09T17:41:43.503Z",
-  "updatedAt": "2026-03-05T16:36:51.850573Z",
+  "updatedAt": "2026-11-28T12:15:56.342556Z",
   "isDeleted": false,
-  "testedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "2026-11-28T12:15:56.342Z",
   "publishedAt": "0001-01-01T00:00:00Z",
   "entityId": "54ddead1-221e-4151-99aa-7016e7574d9b",
   "version": "draft",
   "name": "sr audit",
   "commitId": "commit-1577bf0b-2e28-4261-a0fd-88d675c65bcb",
-  "status": "draft",
+  "status": "tested",
   "lastVersion": "",
   "isLive": false,
   "commitInfo": {
@@ -28,24 +28,11 @@
  "attribute": "",
  "sourceType": "",
  "executedValue": 5000,
- "config": null,
- "value": null,
+ "config": {
+  
+ },
+ "query": "",
  "next": "",
- "previous": "name",
- "schemaId": ""
-},
-   "name": {
- "name": "name",
- "dataType": "string",
- "isOptional": false,
- "isNullable": true,
- "isCaseSensitive": false,
- "attribute": "",
- "sourceType": "",
- "executedValue": "archit",
- "config": null,
- "value": null,
- "next": "Salary",
  "previous": "",
  "schemaId": ""
 }
@@ -99,43 +86,8 @@
  "query": "",
  "parent": "",
  "children": [
-  "rule_02",
   "rule_lvpaf51ev2pmwq7px0m"
  ],
- "leftNode": null,
- "rightNode": null,
- "siblingIndex": 1,
- "returnType": ""
-},
-    "rule_02": {
- "value": null,
- "sourceType": "",
- "name": "",
- "operator": "isNull",
- "dataType": "string",
- "nodeType": "condition",
- "attribute": "",
- "query": "",
- "parent": "rule_01",
- "children": null,
- "leftNode": [
-  "rule_03"
- ],
- "rightNode": null,
- "siblingIndex": 1,
- "returnType": ""
-},
-    "rule_03": {
- "value": null,
- "sourceType": "customInput",
- "name": "",
- "operator": "",
- "dataType": "string",
- "nodeType": "params",
- "attribute": "name",
- "query": "",
- "parent": "rule_02",
- "children": null,
  "leftNode": null,
  "rightNode": null,
  "siblingIndex": 1,
@@ -196,15 +148,15 @@
    },
    "startNode": "rule_01"
   },
-  "firstCustomInput": "name",
+  "firstCustomInput": "Salary",
   "firstRuleChain": "",
   "ruleSetPolicy": "",
   "description": "",
   "policy": "",
   "comment": "",
   "type": "simpleRule",
-  "dataSetId": null,
-  "ruleSet": null,
+  "dataSetId": "",
+  "ruleSet": [],
   "settings": {
    "startAt": "0001-01-01T00:00:00Z",
    "endAt": "0001-01-01T00:00:00Z",
@@ -223,15 +175,19 @@
     },
     "CacheKeys": ""
    },
-   "timezone": "",
+   "timezone": "Asia/Calcutta",
    "dateFormat": "in",
    "timeout": 0,
    "timeoutAsync": 0,
    "timeoutCron": 0,
-   "styles": null
+   "styles": null,
+   "datamask": {
+    "enableInTest": false,
+    "keys": null
+   }
   },
   "isDemo": false,
-  "warnings": null,
+  "warnings": [],
   "schemaVersion": "0.1.1"
  }
 }
